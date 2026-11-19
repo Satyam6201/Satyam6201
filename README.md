@@ -12,7 +12,7 @@
   <a href="mailto:satyamkmishraa@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-red?style=for-the-badge&logo=gmail&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/satyam-kumar-mishra-dev/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="https://github.com/Satyam6201"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="https://leetcode.com/u/SatyamMIshra62"><img src="https://img.shields.io/badge/LeetCode-1000%2B%20Solved-orange?style=for-the-badge&logo=leetcode&logoColor=white"></a>
+  <a href="https://leetcode.com/u/SatyamMIshra62"><img src="https://img.shields.io/badge/LeetCode-1100%2B%20Solved-orange?style=for-the-badge&logo=leetcode&logoColor=white"></a>
   <a href="https://satyam-devfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-22C55E?style=for-the-badge&logo=vercel&logoColor=white"></a>
 </p>
 
@@ -23,7 +23,7 @@
 ## 👨‍💻 About Me
 
 ```diff
-+ Full Stack Software Engineer (MERN + Next.js) | Generative AI | 1000+ DSA Problems Solved
++ Full Stack Software Engineer (MERN + Next.js) | Generative AI | 1100+ DSA Problems Solved
 ```
 
 I'm a **Computer Science Engineer (B.Tech, 2022–2026)** with production experience across the **MERN stack, Next.js, TypeScript and Generative AI** (RAG, LangChain, LLM pipelines). I build secure, scalable backends with **Node.js, Redis (Pub/Sub & caching) and WebSockets/WebRTC**, and ship them with **Docker and GitHub Actions CI/CD**.
@@ -208,7 +208,7 @@ I'm a **Computer Science Engineer (B.Tech, 2022–2026)** with production experi
 ## 🏆 Achievements & Certifications
 
 - 🥇 **Winner**, Innovative Project Award, College Tech Expo 2025
-- 🧩 **1000+ DSA problems** solved on LeetCode (Java), 400+ day streak
+- 🧩 **1100+ DSA problems** solved on LeetCode (Java), 400+ day streak
 - 🎓 Mentored **250+ engineering students** through hands-on Java and Full-Stack workshops
 - 📜 **Certifications:**
   - Full Stack Development Internship, Code Innovative Technologies
