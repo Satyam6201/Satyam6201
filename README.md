@@ -181,7 +181,6 @@ flowchart LR
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Satyam6201&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Activity Graph" />
 
 <br/>
 
