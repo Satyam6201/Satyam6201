@@ -173,7 +173,6 @@ flowchart LR
 
 <br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=Satyam6201&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="165" alt="GitHub Stats" />
 <img src="https://streak-stats.demolab.com?user=Satyam6201&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" height="165" alt="GitHub Streak" />
 
 <br/>
